@@ -1,4 +1,4 @@
 # Welcome to the mjyscode wiki!
-you are welcome to MJYs code center>
+you are welcome to MJYs code center
 
 
